@@ -1,0 +1,50 @@
+.about {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 60px 80px;
+  height: 90vh;
+  font-family: 'Poppins', sans-serif;
+
+  /* Glassy Card Background */
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(20px);
+  border-radius: 20px;
+  box-shadow: 0 8px 30px rgba(219, 214, 214, 0.674);
+  margin: 40px 60px;
+  box-sizing: border-box;
+}
+
+.about-text {
+  flex: 1;
+  max-width: 500px;
+}
+
+.about-text h1 {
+  font-size: 48px;
+  font-weight: bold;
+  line-height: 1.2;
+  color: #ffffff;
+}
+
+.about-text h1 span {
+  color: #bbbbbb;
+}
+
+.about-text p {
+  margin-top: 20px;
+  font-size: 16px;
+  color: #cccccc;
+}
+
+.explore-btn:hover {
+  background-color: #dddddd;
+  color: #000000;
+}
+
+.about-clock {
+  background: #333;
+  border-radius: 50%;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+  padding: 50px;
+}
