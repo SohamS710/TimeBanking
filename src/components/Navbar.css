@@ -49,7 +49,7 @@
   border-radius: 8px;
   border: none;
   cursor: pointer;
-  font-weight: 600;
+  font-weight: normal !important;
   transition: background-color 0.3s ease, color 0.3s ease;
 }
 

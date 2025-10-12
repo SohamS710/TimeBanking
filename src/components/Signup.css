@@ -1,0 +1,86 @@
+/* SignUp Page Styles */
+.signup-container {
+  background: linear-gradient(135deg, #2c3e50, #bdc3c7);
+  min-height: 80vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+  width: 100%;
+  box-sizing: border-box;
+  color: white;
+}
+
+.signup-container h2 {
+  margin-bottom: 30px;
+  text-align: center;
+  font-weight: 700;
+  font-size: 2rem;
+}
+
+.signup-container form {
+  width: 100%;
+  max-width: 400px;
+}
+
+.signup-container form div {
+  margin-bottom: 20px;
+}
+
+.signup-container label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+}
+
+.signup-container input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 6px;
+  border: none;
+  font-size: 1rem;
+}
+
+.signup-container button {
+  width: 100%;
+  padding: 12px;
+  background-color: #007BFF;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  font-weight: 700;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.signup-container button:hover {
+  background-color: #0056b3;
+}
+
+.login-text {
+  margin-top: 20px;
+  font-size: 1rem;
+  text-align: center;
+}
+
+.login-link {
+  color: #007BFF; 
+  font-weight: 600; 
+  text-decoration: none;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.login-link:hover {
+  color: #0056b3;
+  text-decoration: underline;
+}
+
+.error-text {
+  color: #ff6b6b;
+  margin-bottom: 10px;
+  font-weight: 600;
+  text-align: center;
+}
