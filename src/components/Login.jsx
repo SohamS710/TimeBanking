@@ -16,9 +16,10 @@ function Login() {
       return;
     }
 
-    if (email === "user@example.com" && password === "password123") {
+    if (email === "soham@gmail.com" && password === "password123") {
       setError("");
-      navigate("/");
+      localStorage.setItem("isAuthenticated", "true");
+      navigate("/profile");
     } else {
       setError("Invalid email or password.");
     }

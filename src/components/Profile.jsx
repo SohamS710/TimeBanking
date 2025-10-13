@@ -1,18 +1,16 @@
-// src/components/Profile.jsx
 import React from 'react';
 import './Profile.css';
-import vinylImage from '../assets/images/vinyl.png'; 
-import profilePhoto from '../assets/images/profile-pic.jpeg'; // Assuming you add a profile photo here
+import profileImage from '../assets/IMG_1965.JPG';  // Import the image
 
 const Profile = () => {
-    // UPDATED Dummy Data
+    // Dummy data for the profile
     const userInfo = {
         name: "Soham Shinde",
-        number: "+91 77189 11933", // NEW FIELD
-        email: "sohamshinde07102@gmail.com", // Existing, but confirming
-        photo: profilePhoto, // Use the imported photo
-        credits: 50, // Time Banking Credits (NEW FIELD)
-        services: "Web Design, Tutoring, Home Repair", // NEW FIELD
+        number: "+91 77189",
+        email: "soham@gmail.com",
+        photo: profileImage,  // Use the imported image
+        credits: 50,
+        services: "Web Design, Tutoring, Home Repair",
         skills: ["React", "JavaScript", "HTML/CSS", "Node.js", "Git"],
         bio: "Front-end developer focused on building scalable and accessible web applications."
     };
@@ -23,9 +21,8 @@ const Profile = () => {
                 <h1 className="profile-title-overlay">User Profile</h1>
 
                 <div className="profile-details">
-                    {/* --- BASIC INFO SECTION --- */}
                     <div className="info-group basic-info">
-                        <h2>Basic Info</h2> {/* Title like "Basic info" in your example */}
+                        <h2>Basic Info</h2>
                         
                         <div className="profile-photo-row">
                             <img src={userInfo.photo} alt={`${userInfo.name}'s Profile`} className="profile-photo"/>
@@ -35,7 +32,6 @@ const Profile = () => {
                             </div>
                         </div>
 
-                        {/* Data Rows */}
                         <div className="data-row">
                             <span className="data-label">Name</span>
                             <span className="data-value">{userInfo.name}</span>
@@ -49,13 +45,11 @@ const Profile = () => {
                             <span className="data-value">{userInfo.email}</span>
                         </div>
                     </div>
-                    
+
                     <hr className="divider"/>
 
-                    {/* --- TIME BANKING / SERVICES SECTION --- */}
                     <div className="info-group time-banking-info">
                         <h2>TimeBank Info & Services</h2>
-
                          <div className="data-row">
                             <span className="data-label">Credits</span>
                             <span className="data-value">{userInfo.credits}</span>
@@ -65,10 +59,7 @@ const Profile = () => {
                             <span className="data-value services-value">{userInfo.services}</span>
                         </div>
                     </div>
-                    
-                    {/* You can remove the old Contact Information section if it duplicates data */}
-                    
-                    {/* --- EXISTING SKILLS AND BIO --- */}
+
                     <section className="skills">
                         <h2>Skills</h2>
                         <ul>

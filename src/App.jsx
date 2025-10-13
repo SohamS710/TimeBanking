@@ -6,6 +6,7 @@ import Footer from './components/Footer';
 import Login from './components/Login';
 import Signup from './components/Signup';
 import Profile from './components/Profile';
+import PrivateRoute from './components/PrivateRoute';
 import './App.css';
 
 const App = () => (
@@ -17,7 +18,14 @@ const App = () => (
         <Routes>
           <Route path="/" element={<About />} />
           <Route path="/About" element={<About />} />
-          <Route path="/Profile" element={<Profile />} />
+          <Route
+            path="/Profile"
+            element={
+              <PrivateRoute>
+                <Profile />
+              </PrivateRoute>
+            }
+          />
           <Route path="/Login" element={<Login />} />
           <Route path="/Signup" element={<Signup />} />
         </Routes>

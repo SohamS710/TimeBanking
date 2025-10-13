@@ -1,8 +1,17 @@
 import React from "react";
-import { Link } from "react-router-dom";
+import { Link, useNavigate } from "react-router-dom";
 import "./Navbar.css";
 
 function Navbar() {
+  const navigate = useNavigate();
+
+  const isAuthenticated = localStorage.getItem("isAuthenticated") === "true";
+
+  const handleLogout = () => {
+    localStorage.removeItem("isAuthenticated");
+    navigate("/login");
+  };
+
   return (
     <nav className="navbar">
       <div className="logo">TimeBanking</div>
@@ -10,14 +19,26 @@ function Navbar() {
         <li>
           <Link to="/">Home</Link>
         </li>
+        {/* Link to scroll to the Features section in About.jsx */}
         <li>
-          <Link to="/about">About</Link>
+          <a href="#features">About</a>
         </li>
         <li>
-          <Link to="/login" className="login-link">
-            Login / Sign Up
-          </Link>
+          <Link to="/profile">Profile</Link>
         </li>
+        {!isAuthenticated ? (
+          <li>
+            <Link to="/login" className="login-link">
+              Login / Sign Up
+            </Link>
+          </li>
+        ) : (
+          <li>
+            <button onClick={handleLogout} className="logout-button">
+              Logout
+            </button>
+          </li>
+        )}
       </ul>
     </nav>
   );

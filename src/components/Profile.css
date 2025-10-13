@@ -1,21 +1,17 @@
-/* src/components/Profile.css - CLEANED AND MERGED STYLES */
+/* src/components/Profile.css */
 
 /* --- GLOBAL CONTAINER AND DARK THEME SETUP --- */
 
 .profile-container {
-    /* Set dark grey background and light text for the whole profile box */
     display: block; /* Changed from flex to block for standard content flow */
     min-height: 100vh;
     max-width: 800px; /* Use max-width for centering */
     margin: 40px auto;
-    
-    /* Remove left padding to allow vinyl to hug the edge */
-    padding: 20px 20px 20px 0; 
-    
+    padding: 20px 20px 20px 0;
     background: rgba(255, 255, 255, 0.1); /* Dark Grey Background */
     color: #f8f8f8; /* Default Light Text Color */
     border-radius: 8px;
-    box-shadow: 0 8px 30px rgba(221, 221, 221, 0.5); 
+    box-shadow: 0 8px 30px rgba(221, 221, 221, 0.5);
 }
 
 /* --- TITLE OVERLAY STYLING (User Profile) --- */
@@ -23,43 +19,40 @@
 .profile-title-overlay {
     position: absolute;
     top: 0;
-    left: 30px; 
-    z-index: 2; 
-    
+    left: 30px;
+    z-index: 2;
     color: #f8f8f8; /* Ensure h1 is light */
-    font-size: 2.5em; 
-    padding: 10px 0; 
-    margin: 0; 
-    
-    border-bottom: none !important; 
-    text-align: left !important;
+    font-size: 2.5em;
+    padding: 10px 0;
+    margin: 0;
+    text-align: left;
+    border-bottom: none !important;
 }
 
 /* --- MAIN CONTENT LAYOUT (Vinyl and Details) --- */
 
 .main-profile-content {
     position: relative;
-    padding: 30px 30px 30px 0; 
+    padding: 30px 30px 30px 0;
     width: 100%;
-    margin-top: 0; /* Title is now inside and positioned absolutely */
     display: flex;
     justify-content: flex-start; /* Start content from the left */
 }
 
-/* --- VINYL BACKGROUND IMAGE STYLING --- */
+/* The background image will be handled in JSX using inline styles instead of CSS */
 
 .main-profile-content::before {
     content: '';
-    background-image: url('../assets/images/vinyl.png'); /* VERIFY PATH */
-    background-size: contain; 
+    /* This background image will be handled in Profile.jsx */
+    background-size: contain;
     background-repeat: no-repeat;
     background-position: left center;
     position: absolute;
     top: 0;
     left: 0;
-    width: 300px; 
-    height: 100%; 
-    opacity: 0.6; 
+    width: 300px;
+    height: 100%;
+    opacity: 0.6;
     z-index: 0;
     transform-origin: top left;
 }
@@ -67,13 +60,12 @@
 /* --- PROFILE DETAILS (Text Content) --- */
 
 .profile-details {
-    position: relative; 
-    z-index: 1; 
-    background-color: transparent; 
-    /* Pushes content right to avoid vinyl overlap */
-    padding-left: 200px; 
+    position: relative;
+    z-index: 1;
+    background-color: transparent;
+    padding-left: 200px; /* Pushes content right to avoid vinyl overlap */
     flex-grow: 1;
-    color: #f8f8f8; /* Ensure details text is light */
+    color: #f8f8f8;
     padding-top: 60px; /* Add space for the h1 title at the top */
 }
 
@@ -96,7 +88,7 @@
     display: flex;
     justify-content: space-between;
     padding: 8px 0;
-    border-bottom: 1px solid #444; 
+    border-bottom: 1px solid #444;
 }
 
 .data-row:last-child {
@@ -140,7 +132,7 @@
     border-radius: 50%;
     object-fit: cover;
     margin-right: 15px;
-    border: 2px solid #ccc; 
+    border: 2px solid #ccc;
 }
 
 .photo-actions {
@@ -156,11 +148,12 @@
 }
 
 .services-value {
-    font-weight: normal; 
-    text-align: left; 
+    font-weight: normal;
+    text-align: left;
 }
 
 /* --- EXISTING SKILLS STYLING (Simplified for Dark Theme) --- */
+
 .skills ul {
     list-style-type: disc; /* Use bullets */
     padding-left: 20px;
@@ -175,15 +168,29 @@
 }
 
 /* --- MEDIA QUERIES --- */
+
 @media (max-width: 768px) {
     .profile-details {
-        padding-left: 20px; 
+        padding-left: 20px;
         padding-top: 80px; /* More space for the title on mobile */
     }
+    
     .main-profile-content::before {
-        width: 200px; 
-        left: -50px; 
-        opacity: 0.3; 
+        width: 200px;
+        left: -50px;
+        opacity: 0.3;
+    }
+    
+    .profile-photo {
+        width: 50px; /* Adjust profile photo size on smaller screens */
+        height: 50px;
+    }
+    
+    .data-label, .data-value {
+        font-size: 0.85em; /* Adjust font size for mobile */
+    }
+    
+    .profile-title-overlay {
+        font-size: 2em; /* Adjust title font size for mobile */
     }
 }
-

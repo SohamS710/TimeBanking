@@ -1,6 +1,7 @@
+/* Styling the clock */
 .clock {
   text-align: center;
-  font-size: 24px;
+  font-size: 3rem; /* Increase the font size to 3rem */
   font-weight: bold;
-  color: #2c3e50;
+  color: white; /* Change color to white */
 }

@@ -1,18 +1,30 @@
+/* Reset box-sizing to border-box */
 *, *::before, *::after {
   box-sizing: border-box;
 }
 
+/* Ensure the gradient background covers the full page */
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%; /* Ensure full height for the gradient background */
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(to bottom right, #1e1e1e, #2c2c2c); /* Dark gradient background */
+  color: #ffffff;
+}
+
+/* Main app container */
 .App {
-  height: 100vh;
-  background: linear-gradient(135deg, #2c3e50, #bdc3c7);
+  height: 100vh; /* Ensure it takes up the full viewport height */
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  font-family: 'Poppins', sans-serif;
   color: white;
+  z-index: 1; /* Keeps the app content above the gradient background */
 }
 
+/* Wrapper for the clock */
 .clock-wrapper {
   position: absolute;
   top: 50%;
@@ -20,7 +32,7 @@
   transform: translateY(-50%);
 }
 
-
+/* Content styling */
 .content {
   margin-top: 100px;
   display: flex;
@@ -30,17 +42,20 @@
   padding-right: 50px;
 }
 
+/* Logo styling (if you have an app logo) */
 .App-logo {
   height: 40vmin;
   pointer-events: none;
 }
 
+/* Animation for the logo (if required) */
 @media (prefers-reduced-motion: no-preference) {
   .App-logo {
     animation: App-logo-spin infinite 20s linear;
   }
 }
 
+/* Header styling for the app */
 .App-header {
   background-color: #282c34;
   min-height: 100vh;
@@ -52,10 +67,12 @@
   color: white;
 }
 
+/* Link styling for the app */
 .App-link {
   color: #61dafb;
 }
 
+/* Logo spin animation */
 @keyframes App-logo-spin {
   from {
     transform: rotate(0deg);
@@ -65,30 +82,14 @@
   }
 }
 
-body {
-  margin: 0;
-  padding: 0;
-  font-family: 'Poppins', sans-serif;
-  background: linear-gradient(to bottom right, #1e1e1e, #2c2c2c);
-  color: #ffffff;
-  min-height: 100vh;
-}
-
-html, body {
-  margin: 0;
-  padding: 0;
-  height: 100%;
-  font-family: 'Poppins', sans-serif;
-  background: linear-gradient(to bottom right, #1e1e1e, #2c2c2c);
-  color: #ffffff;
-}
-
+/* Page wrapper for full height */
 .page-wrapper {
   min-height: 100vh;
   display: block;
   position: relative;
 }
 
+/* Content area styling */
 .content-area {
   padding-bottom: 0;
   margin-bottom: 0;
