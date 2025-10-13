@@ -10,9 +10,9 @@ const Footer = () => (
 
     <div className="footer-contact">
       <h3>Contact Us</h3>
-      <p>Email: contact@yourcompany.com</p>
+      <p>Email: support@timebanking.com</p>
       <p>Phone: +91 12345 67890</p>
-      <p>Address: 123 Main Street</p>
+      <p>Address:Pune</p>
     </div>
   </footer>
 );
