@@ -4,7 +4,7 @@ import './Footer.css';
 const Footer = () => (
   <footer className="footer">
     <div className="footer-left">
-      <h2>Your Company</h2>
+      <h2>TimeBanking</h2>
       <p>© 2025 All rights reserved.</p>
     </div>
 
