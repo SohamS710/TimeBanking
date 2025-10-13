@@ -15,9 +15,9 @@ const App = () => (
       <main className="content-area">
         <Routes>
           <Route path="/" element={<About />} />
-          <Route path="/about" element={<About />} />
-          <Route path="/login" element={<Login />} />
-          <Route path="/signup" element={<Signup />} />
+          <Route path="/About" element={<About />} />
+          <Route path="/Login" element={<Login />} />
+          <Route path="/Signup" element={<Signup />} />
         </Routes>
       </main>
 
