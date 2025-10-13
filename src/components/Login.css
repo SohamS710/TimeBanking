@@ -1,15 +1,21 @@
-/* Login Page Styles */
 .login-container {
-  background: linear-gradient(135deg, #2c3e50, #bdc3c7);
+  font-family: 'Poppins', sans-serif;
   min-height: 80vh;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
   padding: 40px 20px;
-  width: 100%;
+  width: 80%;
   box-sizing: border-box;
-  color: white;
+
+  /* Glassy effect similar to .about */
+  background: rgba(255, 255, 255, 0.10);
+  backdrop-filter: blur(20px);
+  border-radius: 20px;
+  box-shadow: 0 8px 30px rgba(219, 214, 214, 0.674);
+  margin: 40px auto;
+  color: #fff;
 }
 
 .login-container h2 {
@@ -17,6 +23,7 @@
   text-align: center;
   font-weight: 700;
   font-size: 2rem;
+  color: #ffffff;
 }
 
 .login-container form {
@@ -32,49 +39,68 @@
   display: block;
   margin-bottom: 6px;
   font-weight: 600;
+  color: #dddddd;
+  letter-spacing: 0.5px;
 }
 
 .login-container input {
-  width: 100%;
-  padding: 10px;
-  border-radius: 6px;
-  border: none;
+  width: 110%;
+  padding: 12px;
+  border-radius: 12px;
+  border: 1.5px solid #bbbbbb55;
+  background: rgba(255,255,255,0.02);
+  color: #fff;
   font-size: 1rem;
+  backdrop-filter: blur(4px);
+  transition: border 0.2s;
+  outline: none;
+  margin-bottom: 3px;
+}
+
+.login-container input:focus {
+  border-color: #bbbbbb;
 }
 
 .login-container button {
-  width: 100%;
+  width: 117%;
   padding: 12px;
-  background-color: #007BFF;
+  background: rgba(80, 170, 255, 0.9); /* Similar blue accent */
   border: none;
-  border-radius: 6px;
-  color: white;
+  border-radius: 12px;
+  color: #fff;
   font-weight: 700;
   font-size: 1.1rem;
+  letter-spacing: 0.5px;
   cursor: pointer;
-  transition: background-color 0.3s ease;
-}
-
-.login-container button:hover {
-  background-color: #0056b3;
-}
-
-.signup-text {
-  margin-top: 20px;
-  font-size: 1rem;
+  transition: background 0.3s;
+  box-shadow: 0 2px 12px rgba(80, 170, 255, 0.18);
+  /* display: flex; */
   text-align: center;
 }
 
+.login-container button:hover {
+  background: #bbbbbb; /* Matches .explore-btn:hover accent */
+  color: #222;
+}
+
+.signup-text {
+  margin-top: 22px;
+  font-size: 1rem;
+  text-align: center;
+  color: #dddddd;
+  letter-spacing: 0.2px;
+}
+
 .signup-link {
-  color: #007BFF; /* Highlighting link color */
-  font-weight: 600; /* Bold the link to stand out */
+  color: #56aaff; /* A soft blue accent similar to .about section */
+  font-weight: 600;
   text-decoration: none;
   cursor: pointer;
-  transition: color 0.3s ease;
+  transition: color 0.3s;
 }
 
 .signup-link:hover {
-  color: #0056b3;
+  color: #bbbbbb;
   text-decoration: underline;
 }
 
@@ -83,4 +109,7 @@
   margin-bottom: 10px;
   font-weight: 600;
   text-align: center;
+  background: rgba(255,255,255,0.07);
+  border-radius: 8px;
+  padding: 8px 0;
 }
