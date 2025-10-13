@@ -8,6 +8,7 @@ import Signup from './components/Signup';
 import Profile from './components/Profile';
 import PrivateRoute from './components/PrivateRoute';
 import './App.css';
+import ServiceListing from './components/ServiceListing';
 
 const App = () => (
   <Router>
@@ -26,6 +27,7 @@ const App = () => (
               </PrivateRoute>
             }
           />
+          <Route path='/Services' element = {<ServiceListing />} />
           <Route path="/Login" element={<Login />} />
           <Route path="/Signup" element={<Signup />} />
         </Routes>

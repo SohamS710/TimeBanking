@@ -23,6 +23,9 @@ function Navbar() {
         <li>
           <a href="#features">About</a>
         </li>
+        <li>  
+          <Link to="/Services">Services</Link>
+        </li>
         <li>
           <Link to="/profile">Profile</Link>
         </li>
