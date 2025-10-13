@@ -1,6 +1,4 @@
 import React, { useState, useMemo } from 'react';
-import Navbar from './Navbar.jsx';
-import Footer from './Footer.jsx';
 
 const styles = {
   servicesContainer: {

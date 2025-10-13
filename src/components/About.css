@@ -1,113 +1,203 @@
-/* Main container */
-.about-page {
-  background-color: #282828;
+/* ===== Base Styling ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #0e0e0e;
   color: #fff;
+  font-family: 'Poppins', sans-serif;
+  overflow-x: hidden;
+}
+
+/* ===== About Page ===== */
+.about-page {
   min-height: 100vh;
-  padding: 10vh 15vw;
   display: flex;
   flex-direction: column;
-  justify-content: flex-start;
+  align-items: center;
+  padding: 8vh 10vw;
+  background: radial-gradient(circle at top left, #1a1a1a, #0e0e0e 70%);
 }
 
-/* Text container */
+/* ===== Hero Section (Heading + Clock) ===== */
 .about-text-content {
-  max-width: 600px;
-  margin-bottom: 50px;
+  width: 100%;
+  max-width: 1200px;
+  background: linear-gradient(145deg, #1b1b1b, #111);
+  box-shadow: inset 0 0 40px rgba(255, 255, 255, 0.05),
+              0 10px 30px rgba(0, 0, 0, 0.6);
+  border-radius: 24px;
+  padding: 80px 100px;
+  display: flex;
+  flex-direction: column;
+  /* Add this to fix layout */
+  align-items: flex-start;
 }
 
-/* Flex wrapper for heading and clock */
 .heading-clock-wrapper {
   display: flex;
-  align-items: center; /* Vertically center */
-  justify-content: flex-start; /* Align heading to the left */
-  width: 100%; /* Full width to allow clock to move further right */
+  align-items: center;
+  justify-content: space-between;
+  width: 100%; /* make it full width */
+  flex-wrap: nowrap; /* prevent wrapping */
+  gap: 50px; /* add some gap */
 }
 
-/* Heading styles */
 .about-text-content h1 {
-  font-size: 4.5rem;
+  font-size: 3.8rem;
   font-weight: 700;
-  margin: 0;
-  line-height: 1.1;
   color: #fff;
+  letter-spacing: 1px;
+  line-height: 1.1;
+  max-width: 600px;
+  margin-right: 40px; /* Added margin to create space */
+  margin: 0;
 }
 
-/* Smaller "Not Money" text */
 .about-text-content h1 span {
-  font-size: 4rem;
-  font-weight: 300;
-  color: #ccc;
   display: block;
+  font-weight: 400;
+  color: #a0a0a0;
 }
 
-/* Clock styles */
+/* Fix clock container styles */
 .about-clock {
-  font-size: 4rem !important;
-  font-weight: 600 !important;
-  color: white !important; /* Set the time text color to white */
-  white-space: nowrap;
-  min-width: 140px;
-  margin-left: 400px; /* Increased margin to move clock more right */
-  text-align: right;
+  background: #1a1a1a;
+  padding: 25px 35px;
+  border-radius: 20px;
+  box-shadow: 0 0 40px rgba(255, 255, 255, 0.05),
+  inset 0 0 10px rgba(255, 255, 255, 0.05);
+  display: flex; /* fix display */
+  align-items: center; /* center vertically */
+  justify-content: center; /* center horizontally */
+  min-width: 220px; /* consistent size */
+  margin-left: auto; /* push clock to the right */
 }
 
-/* Paragraph */
+.about-clock span {
+  font-size: 5rem;
+  font-weight: 700;
+  color: #fff;
+  text-shadow: 0 0 20px rgba(255, 255, 255, 0.5);
+  font-family: 'Orbitron', sans-serif;
+  letter-spacing: 2px;
+}
+
+/* Paragraph below the heading+clock */
 .about-text-content p {
-  font-size: 1.25rem;
+  color: #c7c7c7;
+  margin-top: 30px;
+  font-size: 1.1rem;
+  max-width: 800px; /* make paragraph wider and aligned */
   line-height: 1.6;
-  margin-top: 1rem;
-  color: #ddd;
 }
 
-/* Features section */
+/* ===== Features Section ===== */
 .features {
   width: 100%;
-  padding-bottom: 40px;
+  max-width: 1200px;
   text-align: center;
+  margin-top: 80px;
+  padding-bottom: 80px;
 }
 
 .features h2 {
-  font-size: 3rem;
-  margin-bottom: 40px;
-  color: #fff;
+  font-size: 2.8rem;
+  font-weight: 700;
+  color: #f0f0f0;
+  margin-bottom: 50px;
+  text-shadow: 0 0 10px rgba(255, 255, 255, 0.1);
 }
 
+/* ===== Feature Cards ===== */
 .feature-list {
   display: flex;
   justify-content: space-around;
-  gap: 20px;
-  margin-top: 20px;
-  text-align: left;
+  flex-wrap: wrap;
+  gap: 30px;
 }
 
 .feature {
-  flex: 1;
-  padding: 20px;
-  background-color: rgba(255, 255, 255, 0.05);
-  border-radius: 10px;
+  flex: 1 1 300px;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 18px;
+  padding: 32px 28px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(12px);
+  transition: all 0.3s ease;
+}
+
+.feature:hover {
+  transform: translateY(-8px);
+  background: rgba(255, 255, 255, 0.08);
+  box-shadow: 0 12px 32px rgba(255, 255, 255, 0.15);
 }
 
 .feature h3 {
-  font-size: 1.8rem;
-  margin-bottom: 10px;
-  color: #fff;
+  font-size: 1.6rem;
+  font-weight: 600;
+  margin-bottom: 12px;
+  color: #e0e0e0;
 }
 
-/* Responsive for smaller screens */
+.feature p {
+  color: #b0b0b0;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+/* ===== Responsive Design ===== */
+@media (max-width: 1024px) {
+  .about-text-content {
+    padding: 60px 50px;
+  }
+
+  .about-text-content h1 {
+    font-size: 3rem;
+  }
+
+  .about-clock {
+    margin-left: 0;
+    margin-top: 30px;
+    padding: 30px 50px;
+  }
+
+  .about-clock span {
+    font-size: 3.5rem;
+  }
+}
+
 @media (max-width: 700px) {
   .heading-clock-wrapper {
     flex-direction: column;
     align-items: flex-start;
   }
 
-  .about-clock {
-    text-align: left;
-    min-width: auto;
-    font-size: 1.8rem;
-    margin-top: 10px;
+  .about-text-content h1 {
+    font-size: 2.4rem;
   }
-}
 
-html {
-  scroll-behavior: smooth;
+  .about-clock {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .about-text-content p {
+    font-size: 1rem;
+  }
+
+  .features h2 {
+    font-size: 2rem;
+  }
+
+  .feature {
+    flex: 1 1 100%;
+  }
 }

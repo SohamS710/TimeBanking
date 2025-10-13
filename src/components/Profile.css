@@ -12,6 +12,9 @@
     color: #f8f8f8; /* Default Light Text Color */
     border-radius: 8px;
     box-shadow: 0 8px 30px rgba(221, 221, 221, 0.5);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
 }
 
 /* --- TITLE OVERLAY STYLING (User Profile) --- */
@@ -21,12 +24,13 @@
     top: 0;
     left: 30px;
     z-index: 2;
-    color: #f8f8f8; /* Ensure h1 is light */
+    color: #f8f8f8;
     font-size: 2.5em;
     padding: 10px 0;
     margin: 0;
     text-align: left;
     border-bottom: none !important;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.7); /* Added shadow for contrast */
 }
 
 /* --- MAIN CONTENT LAYOUT (Vinyl and Details) --- */
@@ -39,31 +43,13 @@
     justify-content: flex-start; /* Start content from the left */
 }
 
-/* The background image will be handled in JSX using inline styles instead of CSS */
-
-.main-profile-content::before {
-    content: '';
-    /* This background image will be handled in Profile.jsx */
-    background-size: contain;
-    background-repeat: no-repeat;
-    background-position: left center;
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 300px;
-    height: 100%;
-    opacity: 0.6;
-    z-index: 0;
-    transform-origin: top left;
-}
-
 /* --- PROFILE DETAILS (Text Content) --- */
 
 .profile-details {
     position: relative;
     z-index: 1;
     background-color: transparent;
-    padding-left: 200px; /* Pushes content right to avoid vinyl overlap */
+    margin-left: 200px; /* Align content on the right */
     flex-grow: 1;
     color: #f8f8f8;
     padding-top: 60px; /* Add space for the h1 title at the top */
@@ -143,6 +129,11 @@
 }
 
 .remove-link {
+    color: #ff6666;
+    cursor: pointer;
+}
+
+.upload-new {
     color: #ff6666;
     cursor: pointer;
 }
